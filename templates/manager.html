@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Manager View - Upload Photo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+    {# Render Flashed Messages #}
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="flashes">
+          {% for message in messages %}
+            <p style="background-color: #d4edda; padding: 1rem; border-radius: 5px;">{{ message }}</p>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <h1>Upload New Photo</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label for="photo">Select image to upload:</label>
+        <input type="file" id="photo" name="photo" accept="image/png, image/jpeg">
+        <button type="submit">Upload Image</button>
+    </form>
+</body>
+</html>

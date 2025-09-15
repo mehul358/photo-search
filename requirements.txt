@@ -1,0 +1,6 @@
+Flask
+Flask-SQLAlchemy
+google-cloud-storage
+google-cloud-vision
+Whoosh
+python-dotenv

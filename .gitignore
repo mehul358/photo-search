@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-selfcheck.json
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# Whoosh index directory
+indexdir/
+
+# Flask instance folder
+instance/
